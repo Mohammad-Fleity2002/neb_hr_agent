@@ -1,0 +1,18 @@
+{
+    "config": {
+        "memory_name": "HRChatbotMemory",
+        "model_id": "global.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "region": "us-east-1",
+        "role_arn": "arn:aws:iam::600878681787:role/service-role/AmazonSageMaker-ExecutionRole-20260202T111504",
+        "system_prompt": "You are a company HR assistant.\n\nYou help employees with:\n- HR policies\n- Leave balances\n- Company rules\n- General questions\n\nAlways respond professionally and clearly.\nIf question is unrelated to HR, still answer helpfully."
+    },
+    "runtime": {
+        "session_id": "a868959c-6d05-4621-a00a-fe728970a277",
+        "memory_id": "HRChatbotMemory-4wIqyG36j0",
+        "actor_id": "customer_001",
+        "gateway_id": "hr-agent-gw-9gmvntgmcy",
+        "gateway_name": "hr-agent-gw",
+        "gateway_url": "https://hr-agent-gw-9gmvntgmcy.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp"
+    },
+    "saved_at": "2026-02-09T09:55:09.341886"
+}
